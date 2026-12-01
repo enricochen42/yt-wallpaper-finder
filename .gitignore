@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+.v/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded wallpapers & generated reports
+wallpapers/
+
+# OS & logs
+.DS_Store
+*.log
